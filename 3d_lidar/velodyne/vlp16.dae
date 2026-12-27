@@ -5,7 +5,7 @@
             <author>VCGLab</author>
             <authoring_tool>VCGLib | MeshLab</authoring_tool>
         </contributor>
-        <up_axis>Y_UP</up_axis>
+        <up_axis>Z_UP</up_axis>
         <created>jue mar 26 14:09:31 2020</created>
         <modified>jue mar 26 14:09:31 2020</modified>
     </asset>

@@ -7,7 +7,7 @@
         </contributor>
         <created>lun. jul. 31 07:52:20 2017 GMT</created>
         <modified>lun. jul. 31 07:52:20 2017 GMT</modified>
-        <up_axis>Y_UP</up_axis>
+        <up_axis>Z_UP</up_axis>
     </asset>
     <library_geometries>
         <geometry id="shape0-lib" name="shape0">

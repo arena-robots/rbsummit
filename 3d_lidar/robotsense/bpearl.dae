@@ -7,7 +7,7 @@
         </contributor>
         <created>jue. sept. 3 06:46:18 2020 GMT</created>
         <modified>jue. sept. 3 06:46:18 2020 GMT</modified>
-        <up_axis>Y_UP</up_axis>
+        <up_axis>Z_UP</up_axis>
     </asset>
     <library_geometries>
         <geometry id="shape0-lib" name="shape0">
